@@ -1,0 +1,262 @@
+/* Modern Dashboard Styling */
+
+/* Dashboard Container */
+.fi-dashboard {
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+/* Dashboard Grid Layout */
+.fi-dashboard .fi-wi-stats-overview-widget {
+    margin-bottom: 2rem;
+}
+
+.fi-dashboard .fi-wi-chart-widget {
+    margin-bottom: 1.5rem;
+}
+
+/* Widget Cards */
+.fi-wi-stats-overview-widget .fi-wi-stats-overview-widget-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+}
+
+.fi-wi-stats-overview-widget .fi-wi-stats-overview-widget-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Chart Widgets */
+.fi-wi-chart-widget {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+}
+
+.fi-wi-chart-widget:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 12px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Chart Canvas */
+.fi-wi-chart-widget canvas {
+    border-radius: 12px;
+}
+
+/* Widget Headers */
+.fi-wi-stats-overview-widget .fi-wi-stats-overview-widget-card-header,
+.fi-wi-chart-widget .fi-wi-chart-widget-header {
+    background: transparent;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    padding: 1.5rem 1.5rem 1rem 1.5rem;
+}
+
+.fi-wi-stats-overview-widget .fi-wi-stats-overview-widget-card-header-title,
+.fi-wi-chart-widget .fi-wi-chart-widget-header-title {
+    font-weight: 600;
+    font-size: 1.125rem;
+    color: #1e293b;
+    letter-spacing: -0.025em;
+}
+
+/* Widget Content */
+.fi-wi-stats-overview-widget .fi-wi-stats-overview-widget-card-content,
+.fi-wi-chart-widget .fi-wi-chart-widget-content {
+    padding: 1rem 1.5rem 1.5rem 1.5rem;
+}
+
+/* Stats Cards */
+.fi-wi-stats-overview-widget-card-value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.2;
+}
+
+.fi-wi-stats-overview-widget-card-description {
+    color: #64748b;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-top: 0.5rem;
+}
+
+/* Icon Styling */
+.fi-wi-stats-overview-widget-card-description-icon {
+    width: 1rem;
+    height: 1rem;
+    margin-right: 0.5rem;
+    opacity: 0.7;
+}
+
+/* Color Variants */
+.fi-wi-stats-overview-widget-card[data-color="primary"] {
+    border-left: 4px solid #3b82f6;
+}
+
+.fi-wi-stats-overview-widget-card[data-color="success"] {
+    border-left: 4px solid #10b981;
+}
+
+.fi-wi-stats-overview-widget-card[data-color="info"] {
+    border-left: 4px solid #06b6d4;
+}
+
+.fi-wi-stats-overview-widget-card[data-color="warning"] {
+    border-left: 4px solid #f59e0b;
+}
+
+.fi-wi-stats-overview-widget-card[data-color="gray"] {
+    border-left: 4px solid #6b7280;
+}
+
+/* Dashboard Header */
+.fi-dashboard-header {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+}
+
+.fi-dashboard-header-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: -0.05em;
+    margin-bottom: 0.5rem;
+}
+
+.fi-dashboard-header-subtitle {
+    font-size: 1.125rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .fi-dashboard-header-title {
+        font-size: 2rem;
+    }
+    
+    .fi-wi-stats-overview-widget-card-value {
+        font-size: 1.5rem;
+    }
+    
+    .fi-wi-stats-overview-widget .fi-wi-stats-overview-widget-card,
+    .fi-wi-chart-widget {
+        border-radius: 12px;
+    }
+}
+
+/* Loading States */
+.fi-wi-chart-widget-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    color: #64748b;
+    font-size: 0.875rem;
+}
+
+/* Empty States */
+.fi-wi-chart-widget-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    color: #64748b;
+    text-align: center;
+}
+
+.fi-wi-chart-widget-empty-icon {
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: 1rem;
+    opacity: 0.5;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fi-wi-stats-overview-widget .fi-wi-stats-overview-widget-card,
+.fi-wi-chart-widget {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* Custom Scrollbar */
+.fi-dashboard::-webkit-scrollbar {
+    width: 6px;
+}
+
+.fi-dashboard::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 3px;
+}
+
+.fi-dashboard::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 3px;
+}
+
+.fi-dashboard::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.3);
+}
+
+/* Prevent Duplication */
+.fi-dashboard .fi-wi-chart-widget:not(:last-child) {
+    margin-bottom: 1.5rem;
+}
+
+/* Chart Container Spacing */
+.fi-wi-chart-widget-content {
+    padding: 1.5rem;
+}
+
+/* Header Actions Styling */
+.fi-dashboard-header-actions {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+/* Widget Loading States */
+.fi-wi-chart-widget-loading {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    color: #64748b;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+/* Responsive Chart Heights */
+@media (max-width: 768px) {
+    .fi-wi-chart-widget {
+        min-height: 300px;
+    }
+}
+
+@media (min-width: 769px) {
+    .fi-wi-chart-widget {
+        min-height: 400px;
+    }
+}

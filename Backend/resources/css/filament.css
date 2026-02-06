@@ -1,0 +1,729 @@
+/* Filament Dashboard Custom Styles - Premium Edition */
+.fi-page {
+    min-height: 100vh;
+    padding: 2rem !important;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.fi-page-header {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 250, 252, 0.9) 100%) !important;
+    backdrop-filter: blur(20px) !important;
+    border-radius: 24px !important;
+    padding: 4rem 3rem !important;
+    margin-bottom: 3rem !important;
+    box-shadow: 
+        0 25px 50px rgba(0, 0, 0, 0.15) !important,
+        0 0 0 1px rgba(255, 255, 255, 0.2) !important,
+        inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.fi-page-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6, #06b6d4, #10b981, #f59e0b);
+    border-radius: 24px 24px 0 0;
+}
+
+.fi-page-header::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(from 0deg, transparent, rgba(59, 130, 246, 0.1), transparent);
+    animation: rotate 20s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.fi-page-header-heading {
+    background: linear-gradient(135deg, #1e293b 0%, #475569 50%, #0f172a 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    font-weight: 900 !important;
+    font-size: 3.5rem !important;
+    margin-bottom: 1.5rem !important;
+    letter-spacing: -0.05em !important;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.1) !important;
+    position: relative;
+}
+
+.fi-page-header-subheading {
+    color: #64748b !important;
+    font-size: 1.375rem !important;
+    font-weight: 600 !important;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.7;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Premium Widget Styling */
+.fi-widget {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 250, 252, 0.9) 100%) !important;
+    backdrop-filter: blur(20px) !important;
+    border-radius: 24px !important;
+    box-shadow: 
+        0 20px 40px rgba(0, 0, 0, 0.1) !important,
+        0 0 0 1px rgba(255, 255, 255, 0.2) !important,
+        inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    margin-bottom: 2.5rem !important;
+    position: relative;
+    overflow: hidden;
+    min-height: 300px !important;
+}
+
+.fi-widget::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6, #06b6d4, #10b981, #f59e0b);
+    opacity: 0;
+    transition: all 0.4s ease;
+    border-radius: 24px 24px 0 0;
+}
+
+.fi-widget::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(from 0deg, transparent, rgba(59, 130, 246, 0.05), transparent);
+    animation: rotate 30s linear infinite;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.fi-widget:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 
+        0 35px 70px rgba(0, 0, 0, 0.2) !important,
+        0 0 0 1px rgba(255, 255, 255, 0.3) !important,
+        inset 0 1px 0 rgba(255, 255, 255, 0.4) !important;
+}
+
+.fi-widget:hover::before {
+    opacity: 1;
+}
+
+.fi-widget:hover::after {
+    opacity: 1;
+}
+
+.fi-widget-header {
+    background: linear-gradient(135deg, rgba(248, 250, 252, 0.8) 0%, rgba(241, 245, 249, 0.6) 100%) !important;
+    backdrop-filter: blur(10px) !important;
+    border-radius: 24px 24px 0 0 !important;
+    padding: 2.5rem !important;
+    border-bottom: 1px solid rgba(226, 232, 240, 0.6) !important;
+    position: relative;
+    min-height: 80px !important;
+}
+
+.fi-widget-header::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 2.5rem;
+    right: 2.5rem;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.3), transparent);
+    border-radius: 1px;
+}
+
+.fi-widget-title {
+    font-weight: 800 !important;
+    font-size: 1.75rem !important;
+    color: #1e293b !important;
+    letter-spacing: -0.03em !important;
+    margin: 0 !important;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Premium Stats Cards Enhancement */
+.fi-stats-overview-widget {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 250, 252, 0.9) 100%) !important;
+    backdrop-filter: blur(20px) !important;
+    border-radius: 24px !important;
+    box-shadow: 
+        0 20px 40px rgba(0, 0, 0, 0.1) !important,
+        0 0 0 1px rgba(255, 255, 255, 0.2) !important,
+        inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    padding: 2rem !important;
+    min-height: 200px !important;
+}
+
+.fi-stats-overview-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 250, 252, 0.8) 100%) !important;
+    backdrop-filter: blur(10px) !important;
+    border-radius: 20px !important;
+    border: 1px solid rgba(255, 255, 255, 0.4) !important;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    position: relative;
+    overflow: hidden;
+    padding: 2rem !important;
+    margin-bottom: 1.5rem !important;
+    min-height: 140px !important;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08) !important;
+}
+
+.fi-stats-overview-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6, #06b6d4, #10b981, #f59e0b);
+    opacity: 0;
+    transition: all 0.4s ease;
+    border-radius: 20px 20px 0 0;
+}
+
+.fi-stats-overview-card::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(from 0deg, transparent, rgba(59, 130, 246, 0.03), transparent);
+    animation: rotate 25s linear infinite;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.fi-stats-overview-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 
+        0 25px 50px rgba(0, 0, 0, 0.15) !important,
+        0 0 0 1px rgba(59, 130, 246, 0.2) !important;
+    border-color: rgba(59, 130, 246, 0.3) !important;
+}
+
+.fi-stats-overview-card:hover::before {
+    opacity: 1;
+}
+
+.fi-stats-overview-card:hover::after {
+    opacity: 1;
+}
+
+.fi-stats-overview-card .fi-stats-overview-card-value {
+    font-size: 3rem !important;
+    font-weight: 900 !important;
+    background: linear-gradient(135deg, #1e293b 0%, #475569 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    margin-bottom: 0.75rem !important;
+    line-height: 1 !important;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+.fi-stats-overview-card .fi-stats-overview-card-label {
+    font-size: 1.125rem !important;
+    font-weight: 700 !important;
+    color: #475569 !important;
+    margin-bottom: 1rem !important;
+    letter-spacing: -0.025em !important;
+}
+
+.fi-stats-overview-card .fi-stats-overview-card-description {
+    font-size: 0.9rem !important;
+    color: #64748b !important;
+    line-height: 1.5 !important;
+    font-weight: 500 !important;
+}
+
+/* Premium Chart Enhancements */
+.fi-chart-widget {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(248, 250, 252, 0.95) 100%) !important;
+    backdrop-filter: blur(20px) !important;
+    border-radius: 28px !important;
+    box-shadow: 
+        0 25px 50px rgba(0, 0, 0, 0.08) !important,
+        0 0 0 1px rgba(255, 255, 255, 0.3) !important,
+        inset 0 1px 0 rgba(255, 255, 255, 0.4) !important;
+    border: 1px solid rgba(255, 255, 255, 0.4) !important;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    position: relative;
+    overflow: hidden;
+    min-height: 450px !important;
+    max-height: 600px !important;
+}
+
+.fi-chart-widget::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6, #06b6d4, #10b981, #f59e0b);
+    opacity: 0;
+    transition: all 0.4s ease;
+    border-radius: 24px 24px 0 0;
+}
+
+.fi-chart-widget::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(from 0deg, transparent, rgba(59, 130, 246, 0.05), transparent);
+    animation: rotate 30s linear infinite;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.fi-chart-widget:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 
+        0 35px 70px rgba(0, 0, 0, 0.2) !important,
+        0 0 0 1px rgba(255, 255, 255, 0.3) !important,
+        inset 0 1px 0 rgba(255, 255, 255, 0.4) !important;
+}
+
+.fi-chart-widget:hover::before {
+    opacity: 1;
+}
+
+.fi-chart-widget:hover::after {
+    opacity: 1;
+}
+
+.fi-chart-widget-header {
+    background: linear-gradient(135deg, rgba(248, 250, 252, 0.8) 0%, rgba(241, 245, 249, 0.6) 100%) !important;
+    backdrop-filter: blur(10px) !important;
+    border-radius: 24px 24px 0 0 !important;
+    padding: 2.5rem !important;
+    border-bottom: 1px solid rgba(226, 232, 240, 0.6) !important;
+    position: relative;
+    min-height: 100px !important;
+}
+
+.fi-chart-widget-header::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 2.5rem;
+    right: 2.5rem;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.3), transparent);
+    border-radius: 1px;
+}
+
+.fi-chart-widget-content {
+    padding: 3rem !important;
+    min-height: 450px !important;
+    max-height: 600px !important;
+    position: relative;
+}
+
+/* Chart Canvas Styling */
+.fi-chart-widget canvas {
+    border-radius: 16px !important;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.8) 0%, rgba(248, 250, 252, 0.6) 100%) !important;
+    box-shadow: 
+        0 8px 25px rgba(0, 0, 0, 0.05) !important,
+        inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    transition: all 0.3s ease !important;
+}
+
+.fi-chart-widget:hover canvas {
+    box-shadow: 
+        0 12px 35px rgba(0, 0, 0, 0.1) !important,
+        inset 0 1px 0 rgba(255, 255, 255, 0.4) !important;
+    transform: scale(1.01) !important;
+}
+
+/* Advanced Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -200px 0;
+    }
+    100% {
+        background-position: calc(200px + 100%) 0;
+    }
+}
+
+.fi-widget {
+    animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.fi-stats-overview-widget {
+    animation: slideInLeft 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.fi-stats-overview-card {
+    animation: fadeInUp 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.fi-stats-overview-card:nth-child(1) { 
+    animation-delay: 0.1s; 
+    animation-duration: 0.7s;
+}
+.fi-stats-overview-card:nth-child(2) { 
+    animation-delay: 0.2s; 
+    animation-duration: 0.7s;
+}
+.fi-stats-overview-card:nth-child(3) { 
+    animation-delay: 0.3s; 
+    animation-duration: 0.7s;
+}
+.fi-stats-overview-card:nth-child(4) { 
+    animation-delay: 0.4s; 
+    animation-duration: 0.7s;
+}
+.fi-stats-overview-card:nth-child(5) { 
+    animation-delay: 0.5s; 
+    animation-duration: 0.7s;
+}
+
+/* Loading shimmer effect */
+.fi-stats-overview-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.4),
+        transparent
+    );
+    animation: shimmer 2s infinite;
+}
+
+/* Additional Enhancements */
+.fi-page-header {
+    position: relative;
+}
+
+.fi-page-header::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6, #06b6d4);
+    border-radius: 2px;
+}
+
+/* Premium Grid System */
+.fi-widgets-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)) !important;
+    gap: 3rem !important;
+    margin-top: 3rem !important;
+    max-width: 1600px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* Stats grid specific */
+.fi-stats-overview-widget .fi-stats-overview-cards {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)) !important;
+    gap: 2rem !important;
+}
+
+/* Chart grid specific - Better organization */
+.fi-chart-widgets-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr)) !important;
+    gap: 3rem !important;
+    margin-top: 2.5rem !important;
+}
+
+/* Full-width charts for better visibility */
+.fi-chart-widget[data-column-span="full"] {
+    grid-column: 1 / -1 !important;
+    max-width: none !important;
+}
+
+/* Side-by-side charts */
+.fi-chart-widget[data-column-span="1"] {
+    min-height: 500px !important;
+    max-height: 650px !important;
+}
+
+/* Full-width charts (3rd and 4th) */
+.fi-chart-widget[data-column-span="2"] {
+    min-height: 450px !important;
+    max-height: 600px !important;
+    grid-column: 1 / -1 !important;
+}
+
+/* Chart canvas improvements */
+.fi-chart-widget canvas {
+    border-radius: 16px !important;
+    max-width: 100% !important;
+    height: auto !important;
+}
+
+/* Chart legend styling */
+.fi-chart-widget .chartjs-legend {
+    padding: 1rem 0 !important;
+    text-align: center !important;
+}
+
+.fi-chart-widget .chartjs-legend ul {
+    display: flex !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+    gap: 1rem !important;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.fi-chart-widget .chartjs-legend li {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.5rem !important;
+    font-size: 0.875rem !important;
+    font-weight: 500 !important;
+    color: #64748b !important;
+}
+
+/* Chart tooltip styling */
+.fi-chart-widget .chartjs-tooltip {
+    background: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(10px) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    padding: 0.75rem 1rem !important;
+}
+
+/* Button enhancements */
+.fi-btn {
+    border-radius: 12px !important;
+    font-weight: 600 !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.fi-btn-primary {
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important;
+    border: none !important;
+    box-shadow: 0 4px 14px rgba(59, 130, 246, 0.3) !important;
+}
+
+.fi-btn-primary:hover {
+    background: linear-gradient(135deg, #2563eb, #1e40af) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4) !important;
+}
+
+/* Premium Responsive Design */
+@media (max-width: 1400px) {
+    .fi-widgets-grid {
+        max-width: 1200px !important;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)) !important;
+        gap: 2rem !important;
+    }
+}
+
+@media (max-width: 1200px) {
+    .fi-widgets-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)) !important;
+        gap: 1.75rem !important;
+    }
+    
+    .fi-stats-overview-widget .fi-stats-overview-cards {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) !important;
+        gap: 1.25rem !important;
+    }
+    
+    .fi-chart-widgets-grid {
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)) !important;
+        gap: 2rem !important;
+    }
+    
+    .fi-chart-widget-content {
+        min-height: 400px !important;
+        max-height: 550px !important;
+    }
+}
+
+@media (max-width: 992px) {
+    .fi-page {
+        padding: 1.5rem !important;
+    }
+    
+    .fi-page-header {
+        padding: 3rem 2rem !important;
+        margin-bottom: 2.5rem !important;
+    }
+    
+    .fi-page-header-heading {
+        font-size: 3rem !important;
+    }
+    
+    .fi-widgets-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important;
+        gap: 1.5rem !important;
+    }
+    
+    .fi-widget {
+        min-height: 250px !important;
+    }
+    
+    .fi-chart-widget {
+        min-height: 350px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .fi-page {
+        padding: 1rem !important;
+    }
+    
+    .fi-page-header {
+        padding: 2.5rem 1.5rem !important;
+        margin-bottom: 2rem !important;
+    }
+    
+    .fi-page-header-heading {
+        font-size: 2.5rem !important;
+    }
+    
+    .fi-page-header-subheading {
+        font-size: 1.2rem !important;
+    }
+    
+    .fi-widget {
+        margin-bottom: 2rem !important;
+        min-height: 200px !important;
+    }
+    
+    .fi-widgets-grid {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem !important;
+        margin-top: 2rem !important;
+    }
+    
+    .fi-stats-overview-widget .fi-stats-overview-cards {
+        grid-template-columns: 1fr !important;
+        gap: 1rem !important;
+    }
+    
+    .fi-stats-overview-card {
+        padding: 1.5rem !important;
+        min-height: 120px !important;
+    }
+    
+    .fi-stats-overview-card .fi-stats-overview-card-value {
+        font-size: 2.5rem !important;
+    }
+    
+    .fi-chart-widget {
+        min-height: 300px !important;
+    }
+    
+    .fi-chart-widget-content {
+        padding: 2rem !important;
+        min-height: 250px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .fi-page-header {
+        padding: 2rem 1rem !important;
+    }
+    
+    .fi-page-header-heading {
+        font-size: 2rem !important;
+    }
+    
+    .fi-page-header-subheading {
+        font-size: 1rem !important;
+    }
+    
+    .fi-widget-header {
+        padding: 2rem 1.5rem !important;
+    }
+    
+    .fi-widget-title {
+        font-size: 1.5rem !important;
+    }
+    
+    .fi-stats-overview-card {
+        padding: 1.25rem !important;
+    }
+    
+    .fi-stats-overview-card .fi-stats-overview-card-value {
+        font-size: 2rem !important;
+    }
+    
+    .fi-chart-widget-content {
+        padding: 1.5rem !important;
+    }
+}
